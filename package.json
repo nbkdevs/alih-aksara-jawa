@@ -1,0 +1,22 @@
+{
+  "name": "alih-aksara-jawa",
+  "version": "1.0.0",
+  "description": "Pustaka dan CLI JavaScript untuk alih aksara Latin ke Aksara Jawa dan sebaliknya (Unicode U+A980–U+A9DF). Tanpa dependensi.",
+  "keywords": ["aksara-jawa", "aksara jawa", "hanacaraka", "javanese", "javanese-script", "transliteration", "alih-aksara", "unicode", "indonesia", "cli"],
+  "homepage": "https://alihaksarajawa.id/",
+  "bugs": { "url": "https://github.com/nbkdevs/alih-aksara-jawa/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/nbkdevs/alih-aksara-jawa.git" },
+  "license": "MIT",
+  "author": "Alih Aksara Jawa <nbkdevs@gmail.com> (https://alihaksarajawa.id/)",
+  "main": "src/index.js",
+  "module": "src/index.mjs",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "import": "./src/index.mjs", "require": "./src/index.js" },
+    "./package.json": "./package.json"
+  },
+  "bin": { "aksara-jawa": "bin/aksara-jawa.js" },
+  "files": ["src", "bin", "README.md", "LICENSE"],
+  "engines": { "node": ">=14" },
+  "scripts": { "test": "node --test test/index.test.js" }
+}
