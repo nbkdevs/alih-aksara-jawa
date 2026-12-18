@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alih Aksara Jawa: konverter Latin ke Aksara Jawa dan sebaliknya</title>
+  <meta name="description" content="Konverter Latin ke Aksara Jawa dan Aksara Jawa ke Latin (Unicode U+A980–U+A9DF) berbahasa Indonesia. Berjalan di peramban, tanpa pelacakan.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1><span class="mark" aria-hidden="true">ꦲ</span> Alih Aksara Jawa</h1>
+    <p class="sub">Ubah teks Latin ke Aksara Jawa, atau Aksara Jawa kembali ke Latin.</p>
+  </header>
+
+  <div class="arah" role="group" aria-label="Arah alih aksara">
+    <button id="arah-lj" class="btn arah-btn" type="button" aria-pressed="true">Latin → Aksara Jawa</button>
+    <button id="tukar" class="btn ghost" type="button" title="Tukar arah dan pindahkan hasil ke masukan">⇄ Tukar</button>
+    <button id="arah-jl" class="btn arah-btn" type="button" aria-pressed="false">Aksara Jawa → Latin</button>
+  </div>
+
+  <div class="kolom">
+    <div class="sisi">
+      <div class="judul-sisi">
+        <label id="label-masuk" for="masuk">Teks Latin</label>
+        <span class="alat">
+          <button id="contoh" class="tautan" type="button">Contoh</button>
+          <button id="hapus" class="tautan" type="button">Hapus</button>
+        </span>
+      </div>
+      <textarea id="masuk" rows="6" spellcheck="false" placeholder="mis. Sugeng enjang, matur nuwun"></textarea>
+      <p id="hitung" class="hitung">0 karakter</p>
+    </div>
+
+    <div class="sisi">
+      <div class="judul-sisi">
+        <label id="label-hasil" for="hasil">Hasil Aksara Jawa</label>
+        <span class="alat">
+          <button id="kecil" class="tautan" type="button" title="Perkecil huruf" aria-label="Perkecil huruf">A−</button>
+          <button id="besar" class="tautan" type="button" title="Perbesar huruf" aria-label="Perbesar huruf">A+</button>
+          <button id="salin" class="tautan" type="button">Salin</button>
+        </span>
+      </div>
+      <textarea id="hasil" rows="6" readonly spellcheck="false" placeholder="Hasil muncul di sini" lang="jv"></textarea>
+      <p id="info" class="hitung" role="status" aria-live="polite">Hasil saran · periksa kembali</p>
+    </div>
+  </div>
+
+  <div id="opsi" class="opsi">
+    <label><input id="o-murda" type="checkbox"> Aksara murda untuk huruf kapital (N, K, T, S, P, G, B)</label>
+    <label><input id="o-swara" type="checkbox"> Aksara swara untuk vokal di awal kata</label>
+  </div>
+
+  <details class="catatan">
+    <summary>Catatan penulisan</summary>
+    <ul>
+      <li>Huruf <b>e</b> tanpa tanda dibaca <b>pepet</b> (ꦼ); tulis <b>é</b> atau <b>è</b> untuk taling (ꦺ).</li>
+      <li>Konsonan akhir memakai cecak (꧀ꦁ ng), layar (r), wignyan (h), atau pangkon (꧀). Gugus <i>-ya-</i>, <i>-ra-</i>, <i>-re-</i> memakai pengkal, cakra, dan keret.</li>
+      <li>Bunyi f, v, z, kh, sy, dz, gh ditulis dengan aksara rekan (cecak telu).</li>
+      <li>Angka 0–9 menjadi angka Jawa; koma dan titik menjadi pada lingsa dan pada lungsi.</li>
+      <li>Arah balik membaca vokal awal kata yang ditulis dengan aksara ha sebagai <code>ha…</code>.</li>
+    </ul>
+  </details>
+
+  <p class="note">Alih aksara hanya mengubah sistem tulisan, bukan menerjemahkan makna. Hasil merupakan saran alih aksara, bukan validasi ejaan: pilihan ejaan untuk nama, kata serapan, dan bunyi e dapat berbeda menurut pedoman. Jika aksara tampil sebagai kotak, perangkat tujuan belum memiliki font Aksara Jawa.</p>
+  <footer class="foot">Konverter ini dibuat oleh <a href="https://alihaksarajawa.id/">Aksara Jawa</a> (alihaksarajawa.id). Font: Noto Sans Javanese (SIL OFL 1.1). Semua berjalan di peramban Anda; tidak ada data yang dikirim.</footer>
+
+  <script src="alih.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
