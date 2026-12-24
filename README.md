@@ -53,6 +53,10 @@ Arah balik (Aksara Jawa → Latin) membaca vokal di awal kata yang ditulis denga
 
 Agar aksara tampil dengan benar, perangkat perlu font yang mendukung Aksara Jawa, misalnya Noto Sans Javanese. Lihat [panduan Aksara Jawa](https://alihaksarajawa.id/) bila tampil sebagai kotak.
 
+## Coba tanpa memasang
+
+Ingin mencoba dulu di peramban? Buka [Space Alih Aksara Jawa di Hugging Face](https://huggingface.co/spaces/iamnazzal/alih-aksara-jawa). Halaman paket di npm: [alih-aksara-jawa](https://www.npmjs.com/package/alih-aksara-jawa).
+
 ## Tes
 
 ```bash
